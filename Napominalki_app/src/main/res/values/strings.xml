@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">lab6</string>
+    <string-array name="my_list">
+        <item name="item1">сегодня </item>
+        <item name="item2">завтра </item>
+        <item name="item3">на этой неделе</item>
+    </string-array>
+    <string name="text1">Напишите новое что-то там</string>
+    <string name="done">Готово</string>
+    <string name="reschedule_for">Перенести на</string>
+    <string name="complete">Выполнено</string>
+    <string name="back">Назад</string>
+    <string name="add">Добавить</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/delete" android:title="Удалить"></item>
+    <item android:id="@+id/update" android:title="Изменить"></item>
+    <item android:id="@+id/delegate" android:title="Делегировать"></item>
+</menu>
